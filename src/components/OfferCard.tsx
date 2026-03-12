@@ -15,7 +15,7 @@ const OfferCard: React.FC = () => {
           <div className="flex justify-center lg:justify-end">
             <div className="bg-white p-6 rounded-2xl shadow-xl border border-gray-200 max-w-sm">
               <img
-                src="/src/assets/sapatinhos.png"
+                src="/src/assets/sapatinho-main.webp"
                 alt="Sapatinhos Amigurumis"
                 className="w-full h-auto rounded-lg shadow-md"
                 loading="lazy"
